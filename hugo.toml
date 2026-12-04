@@ -1,7 +1,7 @@
-baseurl = "https://voltereta.github.io/tumtumpa"
+baseurl = "https://volteret4.github.io/amoascucha"
 defaultContentLanguage = "es"
 languageCode = "es"
-title = "tumtumpá"
+title = "amoascuchá"
 theme = "dream"
 
 # [services]
@@ -23,14 +23,14 @@ darkTheme = "forest"
 author = "volteret4"
 # description = ""
 avatar = "links/avatar.jpg"
-headerTitle = "tumtumpá"
+headerTitle = "amoascuchá"
 # motto = ""
 
 # footerBottomText = ""
 
 rss = true
 
-utterancesRepo = "volteret4/tumtumpa"
+utterancesRepo = "volteret4/amoascucha"
 
 # valine = true
 # LEANCLOUD_APP_ID = ""
