@@ -2,6 +2,8 @@
 
 Un blog de opiniones personales sobre discos, hecho con [Hugo](https://gohugo.io/).
 
+**[Instalación](#instalación-individual)** · **[Uso](#uso)** · [Documentación](https://volteret4.github.io/docs/proyectos/amoascucha/)
+
 ## Para qué sirve
 
 Para guardar y compartir lo que opino de cada disco que escucho.
@@ -21,6 +23,12 @@ cd amoascucha && hugo server
 ```
 
 Se abre en <http://localhost:1313>. Al subir a `main`, GitHub Actions publica la web.
+
+## Uso
+
+**Versión pública:** <https://volteret4.github.io/amoascucha/>.
+
+Cada disco es un Markdown en `content/`. Escribe uno nuevo, compruébalo con `hugo server` y súbelo a `main`: la web se publica sola.
 
 ## tumtumpa
 
